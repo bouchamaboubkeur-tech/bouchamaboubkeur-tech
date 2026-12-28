@@ -7,10 +7,13 @@ I work across data science and machine learning, with a focus on **large languag
 ---
 
 ### 🚀 Featured Work
-- **[Paris-Saclay Regulations Assistant (RAG)](https://github.com/bouchamaboubkeur-tech/RAG-Reglo)** — Bilingual assistant answering questions about university rules and linking students to the relevant passages (`Python`, `FastAPI`, `Sentence Transformers`, `NumPy`).
-- **[Personal Portfolio](https://github.com/bouchamaboubkeur-tech/portfolio)** — Portfolio showcasing my Data Science, AI/ML projects, competitions, and experience ([Live Site](https://portfolio-eight-mu-63.vercel.app/)).
-- **[Monad](https://portfolio-eight-mu-63.vercel.app/projects/monad)** — Voice agent handling restaurant orders by phone & WhatsApp (`Python`, `FastAPI`, `Twilio`, `OpenAI Realtime API`).
-- **[French Paraphrase Generation](https://portfolio-eight-mu-63.vercel.app/projects/french-paraphrase-generation)** — French paraphrase dataset & fine-tuned LLMs (`Python`, `Hugging Face`, `PyTorch`, `PEFT / LoRA`).
+
+- **[Synapse](https://github.com/bouchamaboubkeur-tech/Synaps)** turns a conversation into a knowledge graph. Follow a change back to the message that prompted it. [Case study & demo](https://portfolio-eight-mu-63.vercel.app/projects/synapse)
+- **[Paris-Saclay Regulations Assistant](https://github.com/bouchamaboubkeur-tech/RAG-Reglo)** answers questions in French and English using retrieval-augmented generation (RAG). Students can check the original passage in the university’s regulations. [Case study & demo](https://portfolio-eight-mu-63.vercel.app/projects/paris-saclay-regulations-assistant)
+- **[Monad](https://portfolio-eight-mu-63.vercel.app/projects/monad)** takes restaurant orders by phone and WhatsApp using a voice agent.
+- **[French Paraphrase Generation](https://portfolio-eight-mu-63.vercel.app/projects/french-paraphrase-generation)** explores how fine-tuning language models on French sentence pairs changes their paraphrases.
+
+[Browse my portfolio](https://portfolio-eight-mu-63.vercel.app/) · [Portfolio source](https://github.com/bouchamaboubkeur-tech/portfolio)
 
 ---
 
